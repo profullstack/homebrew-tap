@@ -3,28 +3,28 @@
 class C0mpute < Formula
   desc "Run a node on the c0mpute decentralized compute network"
   homepage "https://c0mpute.com"
-  version "0.3.204"
+  version "0.3.206"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.204/c0mpute-darwin-aarch64.tar.gz"
-      sha256 "936e5fbede929595e555d6bb0032fe87cca7223b4bc8a26bfe1fd59d1af93477"
+      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.206/c0mpute-darwin-aarch64.tar.gz"
+      sha256 "31f1b1a12a242fdd4ba6e7bf6b0ad6ef71613133ef80ee3d24d7543ed38ab3b1"
     end
     on_intel do
-      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.204/c0mpute-darwin-x86_64.tar.gz"
-      sha256 "da86c69608f8323e5bd1f3e0d57ed5858e5a89b006940720ca9eaaac468ce822"
+      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.206/c0mpute-darwin-x86_64.tar.gz"
+      sha256 "413a059230144237111000d782402f17eeb8f8260f2054111a0424cfa44fef91"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.204/c0mpute-linux-aarch64.tar.gz"
-      sha256 "23cdb89011ce9b9ab3bbd9dabee5ac268b450387b8e751994d22b1ebb0ce7960"
+      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.206/c0mpute-linux-aarch64.tar.gz"
+      sha256 "fcb7cea304ea77627d848c486c9f1cfd7b0c2da2b3dd564e04b5b7e2642a470d"
     end
     on_intel do
-      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.204/c0mpute-linux-x86_64.tar.gz"
-      sha256 "d29cabfc9a586be7ae6e4d46888c6276b127cb9543b6b200d02ad3b095cb342c"
+      url "https://github.com/profullstack/c0mpute/releases/download/v0.3.206/c0mpute-linux-x86_64.tar.gz"
+      sha256 "cd5a67460b5d5421577d0148b41fca511f22b4de58af88717eee2ab4a76a6db2"
     end
   end
 
